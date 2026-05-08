@@ -1,0 +1,15 @@
+C:\Users\MI COMPUTERS\Documents\Spill Labs\SMS\SalesOrderSystem\SalesOrder.Application\bin\Debug\net10.0\SalesOrder.Application.deps.json
+C:\Users\MI COMPUTERS\Documents\Spill Labs\SMS\SalesOrderSystem\SalesOrder.Application\bin\Debug\net10.0\SalesOrder.Application.dll
+C:\Users\MI COMPUTERS\Documents\Spill Labs\SMS\SalesOrderSystem\SalesOrder.Application\bin\Debug\net10.0\SalesOrder.Application.pdb
+C:\Users\MI COMPUTERS\Documents\Spill Labs\SMS\SalesOrderSystem\SalesOrder.Application\bin\Debug\net10.0\SalesOrder.Domain.dll
+C:\Users\MI COMPUTERS\Documents\Spill Labs\SMS\SalesOrderSystem\SalesOrder.Application\bin\Debug\net10.0\SalesOrder.Domain.pdb
+C:\Users\MI COMPUTERS\Documents\Spill Labs\SMS\SalesOrderSystem\SalesOrder.Application\obj\Debug\net10.0\SalesOrder.Application.csproj.AssemblyReference.cache
+C:\Users\MI COMPUTERS\Documents\Spill Labs\SMS\SalesOrderSystem\SalesOrder.Application\obj\Debug\net10.0\SalesOrder.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MI COMPUTERS\Documents\Spill Labs\SMS\SalesOrderSystem\SalesOrder.Application\obj\Debug\net10.0\SalesOrder.Application.AssemblyInfoInputs.cache
+C:\Users\MI COMPUTERS\Documents\Spill Labs\SMS\SalesOrderSystem\SalesOrder.Application\obj\Debug\net10.0\SalesOrder.Application.AssemblyInfo.cs
+C:\Users\MI COMPUTERS\Documents\Spill Labs\SMS\SalesOrderSystem\SalesOrder.Application\obj\Debug\net10.0\SalesOrder.Application.csproj.CoreCompileInputs.cache
+C:\Users\MI COMPUTERS\Documents\Spill Labs\SMS\SalesOrderSystem\SalesOrder.Application\obj\Debug\net10.0\SalesOrd.A57F0720.Up2Date
+C:\Users\MI COMPUTERS\Documents\Spill Labs\SMS\SalesOrderSystem\SalesOrder.Application\obj\Debug\net10.0\SalesOrder.Application.dll
+C:\Users\MI COMPUTERS\Documents\Spill Labs\SMS\SalesOrderSystem\SalesOrder.Application\obj\Debug\net10.0\refint\SalesOrder.Application.dll
+C:\Users\MI COMPUTERS\Documents\Spill Labs\SMS\SalesOrderSystem\SalesOrder.Application\obj\Debug\net10.0\SalesOrder.Application.pdb
+C:\Users\MI COMPUTERS\Documents\Spill Labs\SMS\SalesOrderSystem\SalesOrder.Application\obj\Debug\net10.0\ref\SalesOrder.Application.dll

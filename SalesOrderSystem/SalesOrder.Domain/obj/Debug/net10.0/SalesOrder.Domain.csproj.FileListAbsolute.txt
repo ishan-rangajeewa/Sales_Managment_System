@@ -1,0 +1,11 @@
+C:\Users\MI COMPUTERS\Documents\Spill Labs\SMS\SalesOrderSystem\SalesOrder.Domain\bin\Debug\net10.0\SalesOrder.Domain.deps.json
+C:\Users\MI COMPUTERS\Documents\Spill Labs\SMS\SalesOrderSystem\SalesOrder.Domain\bin\Debug\net10.0\SalesOrder.Domain.dll
+C:\Users\MI COMPUTERS\Documents\Spill Labs\SMS\SalesOrderSystem\SalesOrder.Domain\bin\Debug\net10.0\SalesOrder.Domain.pdb
+C:\Users\MI COMPUTERS\Documents\Spill Labs\SMS\SalesOrderSystem\SalesOrder.Domain\obj\Debug\net10.0\SalesOrder.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MI COMPUTERS\Documents\Spill Labs\SMS\SalesOrderSystem\SalesOrder.Domain\obj\Debug\net10.0\SalesOrder.Domain.AssemblyInfoInputs.cache
+C:\Users\MI COMPUTERS\Documents\Spill Labs\SMS\SalesOrderSystem\SalesOrder.Domain\obj\Debug\net10.0\SalesOrder.Domain.AssemblyInfo.cs
+C:\Users\MI COMPUTERS\Documents\Spill Labs\SMS\SalesOrderSystem\SalesOrder.Domain\obj\Debug\net10.0\SalesOrder.Domain.csproj.CoreCompileInputs.cache
+C:\Users\MI COMPUTERS\Documents\Spill Labs\SMS\SalesOrderSystem\SalesOrder.Domain\obj\Debug\net10.0\SalesOrder.Domain.dll
+C:\Users\MI COMPUTERS\Documents\Spill Labs\SMS\SalesOrderSystem\SalesOrder.Domain\obj\Debug\net10.0\refint\SalesOrder.Domain.dll
+C:\Users\MI COMPUTERS\Documents\Spill Labs\SMS\SalesOrderSystem\SalesOrder.Domain\obj\Debug\net10.0\SalesOrder.Domain.pdb
+C:\Users\MI COMPUTERS\Documents\Spill Labs\SMS\SalesOrderSystem\SalesOrder.Domain\obj\Debug\net10.0\ref\SalesOrder.Domain.dll
