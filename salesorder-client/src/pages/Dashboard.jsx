@@ -4,7 +4,6 @@ import { useNavigate } from 'react-router-dom';
 import { fetchSalesOrders } from '../redux/salesOrderSlice';
 import { fetchClients } from '../redux/clientSlice';
 import { fetchItems } from '../redux/itemSlice';
-import './Dashboard.css';
 
 export default function Dashboard() {
   const dispatch = useDispatch();
